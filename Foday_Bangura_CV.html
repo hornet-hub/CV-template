@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foday Bangura - CV</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            color: #333;
+            background-color: #f5f5f5;
+            line-height: 1.6;
+        }
+
+        .cv-container {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #1a1a1a;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .name {
+            font-size: 32px;
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 5px;
+        }
+
+        .title {
+            font-size: 18px;
+            color: #0d7377;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            font-size: 12px;
+            flex-wrap: wrap;
+        }
+
+        .contact-info span {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: bold;
+            color: #000;
+            background-color: #f0f0f0;
+            padding: 8px 12px;
+            border-left: 4px solid #0d7377;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .entry {
+            margin-bottom: 15px;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 5px;
+        }
+
+        .position {
+            font-weight: bold;
+            color: #000;
+            font-size: 13px;
+        }
+
+        .company {
+            color: #0d7377;
+            font-weight: bold;
+            font-size: 12px;
+        }
+
+        .duration {
+            font-weight: bold;
+            color: #666;
+            font-size: 11px;
+        }
+
+        .location {
+            color: #999;
+            font-size: 11px;
+            margin-bottom: 5px;
+        }
+
+        .description {
+            color: #555;
+            font-size: 11px;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+
+        .skills-list {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+
+        .skill-tag {
+            background-color: #e8f4f8;
+            color: #0d7377;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 10px;
+            font-weight: bold;
+        }
+
+        .competencies {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .competency-item {
+            font-size: 11px;
+        }
+
+        .competency-label {
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 3px;
+        }
+
+        .competency-value {
+            color: #555;
+        }
+
+        .certifications-list {
+            list-style-position: inside;
+            font-size: 11px;
+            color: #555;
+            line-height: 1.8;
+        }
+
+        .certifications-list li {
+            margin-bottom: 5px;
+        }
+
+        .footer-line {
+            border-top: 1px solid #ddd;
+            padding-top: 15px;
+            margin-top: 20px;
+            font-size: 11px;
+            color: #666;
+        }
+
+        @media print {
+            body {
+                background-color: white;
+            }
+
+            .cv-container {
+                box-shadow: none;
+                margin: 0;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Header -->
+        <div class="header">
+            <div class="name">FODAY BANGURA</div>
+            <div class="title">Database Developer & Cloud Specialist</div>
+            <div class="contact-info">
+                <span>📍 Limassol, Cyprus</span>
+                <span>📞 +357 94 401613</span>
+                <span>📧 foday@bangsacademy.com</span>
+                <span>🌐 bangsacademy.com</span>
+            </div>
+        </div>
+
+        <!-- Professional Summary -->
+        <div class="section">
+            <div class="section-title">Professional Summary</div>
+            <p class="description" style="text-align: justify;">
+                Passionate Big Data developer with expertise in cloud and mobile technologies. Starting with DOS programming in 2007, I have built a strong foundation through studies in physics, mathematics, and engineering. I have developed skills at Sulisha School of Computing, Albert Academy, Fourah Bay College, and Limkokwing University. I began my professional career at LamSoft Cooperation, focusing on hardware and software solutions, delivering scalable and secure data systems, and integrating cross-platform mobile apps with Xamarin. I thrive on solving complex problems and leveraging AI to enhance innovation. Fluent in English, Kono, and Krio, I collaborate effectively in diverse environments. Continuous learning drives me to stay updated with technological advancements.
+            </p>
+        </div>
+
+        <!-- Core Competencies -->
+        <div class="section">
+            <div class="section-title">Core Competencies</div>
+            <div class="competencies">
+                <div class="competency-item">
+                    <div class="competency-label">Programming Languages:</div>
+                    <div class="competency-value">C++, C#, VB.NET, PHP, DOS</div>
+                </div>
+                <div class="competency-item">
+                    <div class="competency-label">Frameworks & Platforms:</div>
+                    <div class="competency-value">ASP.NET Core, .NET Framework, Spring Boot, Xamarin</div>
+                </div>
+                <div class="competency-item">
+                    <div class="competency-label">Cloud Platforms:</div>
+                    <div class="competency-value">Amazon Web Services (AWS), Microsoft Azure</div>
+                </div>
+                <div class="competency-item">
+                    <div class="competency-label">Databases:</div>
+                    <div class="competency-value">SQL Server, Database Design, ETL</div>
+                </div>
+                <div class="competency-item">
+                    <div class="competency-label">Infrastructure & Security:</div>
+                    <div class="competency-value">Linux, Cisco Networking, Ethical Hacking, Network Administration</div>
+                </div>
+                <div class="competency-item">
+                    <div class="competency-label">Tools & Technologies:</div>
+                    <div class="competency-value">Crystal Reports, AWS Route53, CompTIA A+</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Professional Experience -->
+        <div class="section">
+            <div class="section-title">Professional Experience</div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div>
+                        <div class="position">Service Team</div>
+                        <div class="company">Char. Pilakoutas Group</div>
+                    </div>
+                    <div class="duration">Jul 2025 - Present</div>
+                </div>
+                <div class="location">Limassol, Cyprus</div>
+                <div class="description">Full-time team member contributing to service operations.</div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div>
+                        <div class="position">Service Team</div>
+                        <div class="company">Shell</div>
+                    </div>
+                    <div class="duration">Aug 2021 - Jul 2023 (2 yrs)</div>
+                </div>
+                <div class="location">Limassol, Cyprus</div>
+                <div class="description">Provided exceptional customer service by greeting customers, answering inquiries, and assisting with fueling operations.</div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div>
+                        <div class="position">Database Developer (Internship)</div>
+                        <div class="company">LamSoft Cooperation</div>
+                    </div>
+                    <div class="duration">Nov 2019 - Jul 2020 (9 mos)</div>
+                </div>
+                <div class="location">Sierra Leone</div>
+                <div class="description">Internship focused on database solutions. Developed scalable data systems and implemented efficient database architectures.</div>
+                <div class="skills-list">
+                    <span class="skill-tag">VB.NET</span>
+                    <span class="skill-tag">Crystal Reports</span>
+                    <span class="skill-tag">C#</span>
+                    <span class="skill-tag">MS SQL Server</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Education -->
+        <div class="section">
+            <div class="section-title">Education</div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div>
+                        <div class="position">Limkokwing University of Creative Technology</div>
+                        <div class="company">Computing</div>
+                    </div>
+                    <div class="duration">2014 - 2019</div>
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div>
+                        <div class="position">Fourah Bay College, University of Sierra Leone</div>
+                        <div class="company">Physics and Mathematics</div>
+                    </div>
+                    <div class="duration">2011 onwards</div>
+                </div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div>
+                        <div class="position">Sulisha Institute</div>
+                        <div class="company">Networking & Hardware Troubleshooting</div>
+                    </div>
+                    <div class="duration">2009 - 2010</div>
+                </div>
+                <div class="location">Freetown, Sierra Leone</div>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <div>
+                        <div class="position">Cloud Academy</div>
+                        <div class="company">Continuing Education - AWS Cloud</div>
+                    </div>
+                    <div class="duration">Jul 2023</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Key Certifications -->
+        <div class="section">
+            <div class="section-title">Key Certifications & Licenses</div>
+            <ul class="certifications-list">
+                <li>Cisco CCNA (200-301) Cert Prep: Security, Automation, and Programmability</li>
+                <li>AWS Networking Masterclass - Amazon VPC & Hybrid Cloud</li>
+                <li>Microsoft Azure Fundamentals</li>
+                <li>Advanced Spring Boot</li>
+                <li>Building APIs with Spring Boot</li>
+                <li>Linux Server Professional - LPIC-101</li>
+                <li>Red Team Ethical Hacking (Intermediate)</li>
+                <li>CompTIA A+ Certification</li>
+                <li>Software Engineer Certification - HackerRank</li>
+                <li>Cisco Networking Foundations</li>
+                <li>Introduction to Cross-Platform Mobile Development with Xamarin</li>
+                <li>Learning Microsoft 365 (Office 365)</li>
+                <li>Spring Framework</li>
+                <li>Blockchain Deep Dive - Binance Academy</li>
+            </ul>
+        </div>
+
+        <!-- Languages -->
+        <div class="section footer-line">
+            <strong>Languages:</strong> English (Fluent), Krio (Fluent), Kono (Fluent)
+        </div>
+    </div>
+</body>
+</html>

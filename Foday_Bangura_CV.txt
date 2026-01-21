@@ -1,0 +1,123 @@
+================================================================================
+                           FODAY BANGURA
+                Database Developer & Cloud Specialist
+================================================================================
+
+📍 Limassol, Cyprus | 📞 +357 94 401613 | 📧 foday@bangsacademy.com | 🌐 bangsacademy.com
+
+================================================================================
+PROFESSIONAL SUMMARY
+================================================================================
+
+Passionate Big Data developer with expertise in cloud and mobile technologies.
+Starting with DOS programming in 2007, I have built a strong foundation through
+studies in physics, mathematics, and engineering. I began my professional career
+at LamSoft Cooperation, focusing on hardware and software solutions, delivering
+scalable and secure data systems, and integrating cross-platform mobile apps with
+Xamarin. I thrive on solving complex problems and leveraging AI to enhance
+innovation. Fluent in English, Kono, and Krio, I collaborate effectively in
+diverse environments. Continuous learning drives me to stay updated with
+technological advancements.
+
+================================================================================
+CORE COMPETENCIES
+================================================================================
+
+PROGRAMMING LANGUAGES
+  C++, C#, VB.NET, PHP, DOS
+
+FRAMEWORKS & PLATFORMS
+  ASP.NET Core, .NET Framework, Spring Boot, Xamarin
+
+CLOUD PLATFORMS
+  Amazon Web Services (AWS), Microsoft Azure
+
+DATABASES
+  SQL Server, Database Design, ETL
+
+INFRASTRUCTURE & SECURITY
+  Linux, Cisco Networking, Ethical Hacking, Network Administration
+
+TOOLS & TECHNOLOGIES
+  Crystal Reports, AWS Route53, CompTIA A+
+
+================================================================================
+PROFESSIONAL EXPERIENCE
+================================================================================
+
+SERVICE TEAM
+Char. Pilakoutas Group | Limassol, Cyprus
+Jul 2025 - Present
+
+Full-time team member contributing to service operations.
+
+
+SERVICE TEAM
+Shell | Limassol, Cyprus
+Aug 2021 - Jul 2023 (2 years)
+
+Provided exceptional customer service by greeting customers, answering inquiries,
+and assisting with fueling operations.
+
+
+DATABASE DEVELOPER (INTERNSHIP)
+LamSoft Cooperation | Sierra Leone
+Nov 2019 - Jul 2020 (9 months)
+
+Internship focused on database solutions. Developed scalable data systems and
+implemented efficient database architectures.
+
+Technologies: VB.NET, Crystal Reports, C#, MS SQL Server
+
+================================================================================
+EDUCATION
+================================================================================
+
+LIMKOKWING UNIVERSITY OF CREATIVE TECHNOLOGY
+Computing
+2014 - 2019
+
+
+FOURAH BAY COLLEGE, UNIVERSITY OF SIERRA LEONE
+Physics and Mathematics
+2011 - ongoing
+
+
+SULISHA INSTITUTE
+Networking & Hardware Troubleshooting
+2009 - 2010
+Freetown, Sierra Leone
+
+
+CLOUD ACADEMY
+Continuing Education - AWS Cloud
+Jul 2023
+
+================================================================================
+KEY CERTIFICATIONS & LICENSES
+================================================================================
+
+✓ Cisco CCNA (200-301) Cert Prep: Security, Automation, and Programmability
+✓ AWS Networking Masterclass - Amazon VPC & Hybrid Cloud
+✓ Microsoft Azure Fundamentals
+✓ Advanced Spring Boot
+✓ Building APIs with Spring Boot
+✓ Linux Server Professional - LPIC-101
+✓ Red Team Ethical Hacking (Intermediate)
+✓ CompTIA A+ Certification
+✓ Software Engineer Certification - HackerRank
+✓ Cisco Networking Foundations
+✓ Introduction to Cross-Platform Mobile Development with Xamarin
+✓ Learning Microsoft 365 (Office 365)
+✓ Spring Framework
+✓ Blockchain Deep Dive - Binance Academy
+
+================================================================================
+LANGUAGES
+================================================================================
+
+English (Fluent)
+Krio (Fluent)
+Kono (Fluent)
+
+================================================================================

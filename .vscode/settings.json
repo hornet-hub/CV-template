@@ -1,0 +1,17 @@
+{
+    // Disable built-in CSS validation because Tailwind's at-rules (@tailwind, @apply)
+    // are not known to the default CSS language service. If you prefer, install
+    // the "Tailwind CSS IntelliSense" extension instead of disabling validation.
+    "css.validate": false,
+    "scss.validate": false,
+    "less.validate": false,
+
+    // Optional: help Tailwind IntelliSense (if installed) pick up file types
+    "tailwindCSS.includeLanguages": {
+        "html": "html",
+        "javascript": "javascript",
+        "javascriptreact": "javascript",
+        "typescriptreact": "typescript"
+    },
+    "liveServer.settings.port": 5501
+}
