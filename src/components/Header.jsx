@@ -21,7 +21,7 @@ const Header = () => {
         </div>
         <div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">Foday Bangura</h1>
-          <p className="mt-1 text-lg sm:text-xl font-medium gradient-text">Database & Cloud Developer</p>
+          <p className="mt-1 text-lg sm:text-xl font-medium gradient-text">Algorithm | Cloud | Data | Physics | Matlab | WebDeveloper | AI | Entrepreneur</p>
           <p className="mt-2 text-sm text-gray-400">Limassol, Cyprus</p>
         </div>
       </motion.div>
@@ -39,6 +39,9 @@ const Header = () => {
         </a>
         <a href="mailto:fodaybangura@example.com" className="p-3 bg-gray-800/60 rounded-full hover:bg-blue-500/20 hover:text-blue-400 transition-all duration-300">
           <Mail className="w-5 h-5" />
+        </a>
+        <a href="tel:+35794401613" className="p-3 bg-gray-800/60 rounded-full hover:bg-blue-500/20 hover:text-blue-400 transition-all duration-300" title="+357 94 401613">
+          <Phone className="w-5 h-5" />
         </a>
       </motion.div>
     </header>
